@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coach Rezza Anggara — Kenapa Kamu Belum Sukses?</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy: #253358;
+      --navy-dark: #1B2540;
+      --white: #FFFFFF;
+      --off: #F5F7FA;
+      --card: #EEF1F7;
+      --text: #0D1525;
+      --body: #3A4A6B;
+      --muted: #8A9DC0;
+      --border: #D8DEE9;
+      --gold: #FFD740;
+      --gold-dark: #FFC107;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--white);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 0 64px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: 'Fraunces', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 4px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--body);
+      padding: 7px 14px;
+      border-radius: 6px;
+      transition: background 0.18s, color 0.18s;
+    }
+
+    .nav-links a:hover {
+      background: var(--off);
+      color: var(--navy);
+    }
+
+    .nav-cta {
+      background: var(--navy);
+      color: #fff !important;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 10px 22px;
+      border-radius: 6px;
+      border-bottom: 3px solid var(--gold);
+      transition: background 0.18s;
+    }
+
+    .nav-cta:hover {
+      background: var(--navy-dark) !important;
+    }
+
+    /* BUTTONS */
+    .btn-solid {
+      background: var(--navy);
+      color: #fff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 13px 26px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background 0.18s, transform 0.18s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-solid:hover {
+      background: var(--navy-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+      font-size: 0.92rem;
+      font-weight: 700;
+      padding: 13px 26px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background 0.18s, transform 0.18s;
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      color: #fff;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 12px 26px;
+      border-radius: 6px;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      display: inline-block;
+      transition: border-color 0.18s, background 0.18s;
+    }
+
+    .btn-outline-white:hover {
+      border-color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .btn-white {
+      background: #fff;
+      color: var(--navy);
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 13px 26px;
+      border-radius: 6px;
+      display: inline-block;
+      transition: background 0.18s, transform 0.18s;
+    }
+
+    .btn-white:hover {
+      background: var(--off);
+      transform: translateY(-2px);
+    }
+
+    /* HERO */
+    #hero {
+      background: var(--navy);
+      padding: 80px 64px 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(255, 215, 64, 0.06) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: flex-end;
+    }
+
+    .hero-left {
+      padding-bottom: 80px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 4px;
+      border: 1px solid var(--gold);
+      margin-bottom: 28px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease 0.1s forwards;
+    }
+
+    .hero-title {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(2.8rem, 5.5vw, 4.4rem);
+      font-weight: 900;
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      color: #fff;
+      margin-bottom: 22px;
+      opacity: 0;
+      animation: fadeUp 0.7s ease 0.2s forwards;
+    }
+
+    .hero-title .gold {
+      color: var(--gold);
+    }
+
+    .hero-title .underline {
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-title .underline::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 3px;
+      background: var(--gold);
+      border-radius: 2px;
+    }
+
+    .hero-sub {
+      font-size: 1.08rem;
+      color: rgba(255, 255, 255, 0.68);
+      line-height: 1.75;
+      max-width: 460px;
+      margin-bottom: 36px;
+      opacity: 0;
+      animation: fadeUp 0.7s ease 0.35s forwards;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      opacity: 0;
+      animation: fadeUp 0.7s ease 0.48s forwards;
+    }
+
+    .hero-right {
+      position: relative;
+      align-self: flex-end;
+      opacity: 0;
+      animation: fadeUp 0.8s ease 0.25s forwards;
+    }
+
+    .hero-img {
+      width: 100%;
+      max-height: 580px;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 40px;
+      left: -28px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 16px 22px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+      min-width: 180px;
+    }
+
+    .hero-badge-num {
+      font-family: 'Fraunces', serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--gold-dark);
+      line-height: 1;
+    }
+
+    .hero-badge-lbl {
+      font-size: 0.78rem;
+      color: var(--body);
+      margin-top: 5px;
+      font-weight: 500;
+    }
+
+    /* MEDIA STRIP */
+    .hero-media {
+      background: var(--navy-dark);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 22px 64px;
+    }
+
+    .media-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .media-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.35);
+      white-space: nowrap;
+    }
+
+    .media-sep {
+      width: 1px;
+      height: 18px;
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .media-logos {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .media-logos span {
+      font-family: 'Fraunces', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.38);
+      letter-spacing: -0.01em;
+      transition: color 0.2s;
+      cursor: default;
+    }
+
+    .media-logos span:hover {
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    /* SECTIONS */
+    .sec {
+      padding: 88px 64px;
+    }
+
+    .sec-white {
+      background: var(--white);
+    }
+
+    .sec-off {
+      background: var(--off);
+    }
+
+    .sec-navy {
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin-bottom: 16px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .eyebrow::after {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    .sec-navy .eyebrow {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .sec-navy .eyebrow::after {
+      background: var(--gold);
+    }
+
+    .h2 {
+      font-family: 'Fraunces', serif;
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      margin-bottom: 18px;
+    }
+
+    .sec-navy .h2 {
+      color: #fff;
+    }
+
+    .lead {
+      font-size: 1rem;
+      color: var(--body);
+      line-height: 1.8;
+      max-width: 560px;
+      margin-bottom: 28px;
+    }
+
+    .sec-navy .lead {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    /* HOOK */
+    .hook-intro {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    .hook-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .hook-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 2px 12px rgba(37, 51, 88, 0.06);
+    }
+
+    .hook-card-full {
+      grid-column: 1 / -1;
+      background: var(--navy);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 28px 32px;
+    }
+
+    .hook-card p {
+      font-family: 'Fraunces', serif;
+      font-size: 1.1rem;
+      font-style: italic;
+      color: var(--body);
+      line-height: 1.7;
+    }
+
+    .hook-card-full p {
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* 9 AREA */
+    .area-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 48px;
+    }
+
+    .area-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .area-card {
+      padding: 40px 30px;
+      text-align: center;
+      background: var(--navy);
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-top: 3px solid var(--gold);
+      transition: background 0.2s, transform 0.2s;
+      cursor: pointer;
+    }
+
+    .area-card:nth-child(3n) {
+      border-right: none;
+    }
+
+    .area-card:nth-child(n+7) {
+      border-bottom: none;
+    }
+
+    .area-card:hover {
+      background: var(--navy-dark);
+      transform: translateY(-3px);
+    }
+
+    .area-num {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 14px;
+      opacity: 0.8;
+    }
+
+    .area-icon {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      color: var(--gold);
+      margin: 0 auto 18px;
+    }
+
+    .area-title {
+      font-family: 'Fraunces', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .area-desc {
+      font-size: 0.855rem;
+      color: rgba(255, 255, 255, 0.60);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+
+    .area-link {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: gap 0.18s;
+    }
+
+    .area-link:hover {
+      gap: 10px;
+    }
+
+    /* VIDEO */
+    .video-section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 48px;
+    }
+
+    .video-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+
+    .vtab {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 9px 18px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      color: var(--body);
+      cursor: pointer;
+      transition: all 0.18s;
+      background: var(--white);
+    }
+
+    .vtab:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .vtab.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .video-wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(37, 51, 88, 0.08);
+    }
+
+    .video-head {
+      background: var(--navy);
+      padding: 24px 36px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .vtag-sm {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.5);
+      margin-bottom: 5px;
+    }
+
+    .vtitle {
+      font-family: 'Fraunces', serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .video-badge {
+      background: rgba(255, 215, 64, 0.15);
+      border: 1px solid rgba(255, 215, 64, 0.3);
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 0.76rem;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .video-body {
+      padding: 36px;
+      background: var(--white);
+    }
+
+    .video-embed {
+      width: 100%;
+      aspect-ratio: 16/9;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .video-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .video-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .video-meta {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .video-nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    .vnav-btn {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--navy);
+      padding: 9px 18px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.18s;
+      background: var(--white);
+    }
+
+    .vnav-btn:hover {
+      border-color: var(--navy);
+      background: var(--off);
+    }
+
+    .vnav-btn.next {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+    }
+
+    .vnav-btn.next:hover {
+      background: var(--navy-dark);
+    }
+
+    /* FAQ */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.65fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .faq-left {
+      position: sticky;
+      top: 88px;
+    }
+
+    .faq-contact-box {
+      margin-top: 32px;
+      padding: 24px 28px;
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .faq-contact-box p {
+      font-size: 0.88rem;
+      color: rgba(255, 255, 255, 0.60);
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 22px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      transition: background 0.18s;
+    }
+
+    .faq-q:hover {
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .faq-q.open {
+      background: rgba(255, 215, 64, 0.05);
+    }
+
+    .faq-q-text {
+      font-size: 0.96rem;
+      font-weight: 600;
+      color: #fff;
+      line-height: 1.5;
+      flex: 1;
+    }
+
+    .faq-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s, transform 0.3s;
+    }
+
+    .faq-q.open .faq-icon {
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+
+    .faq-icon i {
+      font-size: 0.72rem;
+      color: rgba(255, 255, 255, 0.65);
+      transition: color 0.2s;
+    }
+
+    .faq-q.open .faq-icon i {
+      color: var(--navy);
+    }
+
+    .faq-ans {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+
+    .faq-ans.open {
+      max-height: 320px;
+    }
+
+    .faq-ans-inner {
+      margin: 0 28px 22px;
+      padding: 16px 20px;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.62);
+      line-height: 1.8;
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 6px 6px 0;
+    }
+
+    /* TENTANG */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-img {
+      width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+      aspect-ratio: 4/5;
+      box-shadow: 0 20px 60px rgba(37, 51, 88, 0.13);
+    }
+
+    .about-list {
+      list-style: none;
+      margin: 20px 0 32px;
+    }
+
+    .about-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.93rem;
+      color: var(--body);
+      line-height: 1.65;
+    }
+
+    .about-list li:first-child {
+      border-top: 1px solid var(--border);
+    }
+
+    .about-list li strong {
+      color: var(--text);
+      display: block;
+      font-weight: 600;
+      margin-bottom: 3px;
+    }
+
+    .about-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: var(--card);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+      border-left: 3px solid var(--gold);
+    }
+
+    .quote-block {
+      background: var(--off);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin: 0 0 28px;
+    }
+
+    .quote-block p {
+      font-family: 'Fraunces', serif;
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--navy);
+      line-height: 1.7;
+    }
+
+    .quote-block cite {
+      display: block;
+      font-size: 0.78rem;
+      font-style: normal;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    /* LINKS BAR */
+    .links-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .link-item {
+      padding: 36px 48px;
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: background 0.18s;
+    }
+
+    .link-item:last-child {
+      border-right: none;
+    }
+
+    .link-item:hover {
+      background: var(--off);
+    }
+
+    .li-sub {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .li-title {
+      font-family: 'Fraunces', serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .li-action {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      margin-top: 4px;
+    }
+
+    /* CTA */
+    .cta-center {
+      text-align: center;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    .cta-center .h2 span {
+      color: var(--gold);
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--navy);
+      color: #fff;
+      padding: 60px 64px 40px;
+    }
+
+    .footer-top {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 64px;
+      flex-wrap: wrap;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .footer-logo {
+      font-family: 'Fraunces', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .footer-tagline {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.5);
+      line-height: 1.6;
+      max-width: 240px;
+    }
+
+    .footer-col h4 {
+      font-size: 0.73rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 16px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-col ul a {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.68);
+      transition: color 0.18s;
+    }
+
+    .footer-col ul a:hover {
+      color: #fff;
+    }
+
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 32px auto 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-copy {
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.38);
+    }
+
+    .footer-socials {
+      display: flex;
+      gap: 10px;
+    }
+
+    .footer-socials a {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.55);
+      transition: border-color 0.18s, color 0.18s;
+    }
+
+    .footer-socials a:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(22px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-d1 {
+      transition-delay: 0.08s;
+    }
+
+    .reveal-d2 {
+      transition-delay: 0.16s;
+    }
+
+    .reveal-d3 {
+      transition-delay: 0.24s;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      nav {
+        padding: 0 24px;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .sec {
+        padding: 60px 24px;
+      }
+
+      #hero {
+        padding: 52px 24px 0;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-right {
+        display: none;
+      }
+
+      .hero-media {
+        padding: 18px 24px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .about-img {
+        max-height: 320px;
+        aspect-ratio: auto;
+      }
+
+      .area-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .area-card {
+        border-right: none !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+      }
+
+      .area-card:last-child {
+        border-bottom: none !important;
+      }
+
+      .hook-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .faq-layout {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .faq-left {
+        position: static;
+      }
+
+      .links-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .link-item {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 28px 24px;
+      }
+
+      .link-item:last-child {
+        border-bottom: none;
+      }
+
+      footer {
+        padding: 40px 24px 32px;
+      }
+
+      .footer-top {
+        gap: 36px;
+      }
+
+      .video-tabs {
+        gap: 6px;
+      }
+
+      .vtab {
+        font-size: 0.75rem;
+        padding: 7px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a class="nav-logo" href="#">Rezza Anggara</a>
+    <ul class="nav-links">
+      <li><a href="#materi">9 Materi</a></li>
+      <li><a href="#video">Tonton Video</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="nav-cta" href="#video">Tonton Gratis</a>
+  </nav>
+
+  <!-- ====================================================== -->
+  <!-- HERO                                                    -->
+  <!-- ====================================================== -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-tag">Life Transformation Coach</div>
+        <h1 class="hero-title">
+          Kenapa Kamu<br>
+          <span class="gold underline">Belum Sukses</span><br>
+          Sampai Hari Ini?
+        </h1>
+        <p class="hero-sub">Ada 9 area tersembunyi yang mungkin selama ini menghambatmu — dan kamu belum menyadarinya.
+          Tonton semua videonya secara gratis.</p>
+        <div class="hero-btns">
+          <a href="#materi" class="btn-gold">Lihat 9 Area Penghambat</a>
+          <a href="#video" class="btn-outline-white">Tonton Video Gratis</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img class="hero-img" src="brrz.png" alt="Coach Rezza Anggara" />
+        <div class="hero-badge">
+          <div class="hero-badge-num">500+</div>
+          <div class="hero-badge-lbl">Orang Telah Berubah</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA STRIP -->
+  <div class="hero-media">
+    <div class="media-inner">
+      <span class="media-label">Tampil di</span>
+      <div class="media-sep"></div>
+      <div class="media-logos">
+        <span>Kompas</span>
+        <span>CNBC Indonesia</span>
+        <span>IDN Times</span>
+        <span>Forbes Indonesia</span>
+        <span>Entrepreneur</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================== -->
+  <!-- HOOK                                                    -->
+  <!-- ====================================================== -->
+  <section class="sec sec-off">
+    <div class="container">
+      <div class="hook-intro reveal">
+        <p class="eyebrow">Kenali Masalahnya</p>
+        <h2 class="h2">Apakah Kamu Pernah Bertanya pada Dirimu Sendiri...</h2>
+        <p class="lead" style="margin: 0 auto;">Banyak orang bekerja keras, tapi hasilnya tidak berubah. Bukan karena
+          malas — tapi karena ada yang salah di akarnya.</p>
+      </div>
+      <div class="hook-grid reveal reveal-d1">
+        <div class="hook-card">
+          <p>"Saya sudah kerja keras bertahun-tahun, tapi kenapa hasilnya segitu-gitu aja?"</p>
+        </div>
+        <div class="hook-card">
+          <p>"Orang lain bisa sukses dengan mudah, tapi kenapa saya stuck di tempat yang sama terus?"</p>
+        </div>
+        <div class="hook-card-full">
+          <p>"Mungkin ada yang salah — bukan dengan usahamu, tapi dengan sesuatu yang jauh lebih dalam dari itu. Dan
+            itulah yang akan kita temukan bersama."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== -->
+  <!-- 9 AREA PENGHAMBAT                                       -->
+  <!-- ====================================================== -->
+  <section class="sec sec-navy" id="materi">
+    <div class="container">
+      <div class="area-header reveal">
+        <p class="eyebrow">9 Materi Utama</p>
+        <h2 class="h2">Temukan Area Mana yang Selama Ini Menghambatmu</h2>
+        <p class="lead" style="margin: 0 auto;">Rezza menemukan 9 akar masalah yang paling sering menyebabkan orang
+          tidak kunjung sukses. Cek dirimu di tiap area ini.</p>
+      </div>
+      <div class="area-grid reveal">
+
+        <div class="area-card" onclick="switchVideo(0)">
+          <div class="area-num">Materi #1</div>
+          <div class="area-icon"><i class="fa-solid fa-brain"></i></div>
+          <div class="area-title">Mindset</div>
+          <p class="area-desc">Cara berpikirmu menentukan segalanya. Mindset yang salah akan membatasi hidupmu tanpa
+            kamu sadari — seberapapun keras kamu bekerja.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(1)">
+          <div class="area-num">Materi #2</div>
+          <div class="area-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+          <div class="area-title">Emosi</div>
+          <p class="area-desc">Emosi yang tidak dikelola dengan baik adalah bentuk sabotase diri yang paling halus.
+            Sudahkah kamu benar-benar mengenali emosimu?</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(2)">
+          <div class="area-num">Materi #3</div>
+          <div class="area-icon"><i class="fa-solid fa-people-roof"></i></div>
+          <div class="area-title">Keluarga</div>
+          <p class="area-desc">Pola dan luka dari lingkungan keluarga bisa terus mempengaruhi keputusan dan hidupmu
+            hingga hari ini tanpa kamu menyadarinya.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(3)">
+          <div class="area-num">Materi #4</div>
+          <div class="area-icon"><i class="fa-solid fa-wave-square"></i></div>
+          <div class="area-title">Frekuensi</div>
+          <p class="area-desc">Energi dan frekuensi yang kamu pancarkan setiap hari menentukan apa yang datang ke dalam
+            hidupmu — rezeki, relasi, dan peluang.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(4)">
+          <div class="area-num">Materi #5</div>
+          <div class="area-icon"><i class="fa-solid fa-infinity"></i></div>
+          <div class="area-title">Karma & Archetype</div>
+          <p class="area-desc">Pola karma dan archetype dalam dirimu bisa menciptakan siklus yang terus berulang —
+            mempengaruhi jalanmu tanpa kamu sadari sama sekali.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(5)">
+          <div class="area-num">Materi #6</div>
+          <div class="area-icon"><i class="fa-solid fa-font"></i></div>
+          <div class="area-title">Struktur Nama</div>
+          <p class="area-desc">Nama yang kamu bawa menyimpan energi dan makna. Memahami struktur namamu bisa membuka
+            wawasan baru tentang jalan hidupmu.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(6)">
+          <div class="area-num">Materi #7</div>
+          <div class="area-icon"><i class="fa-solid fa-clover"></i></div>
+          <div class="area-title">Luck</div>
+          <p class="area-desc">Keberuntungan bukan soal nasib semata. Ada cara nyata untuk menciptakan kondisi yang
+            mengundang keberuntungan masuk ke hidupmu.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(7)">
+          <div class="area-num">Materi #8</div>
+          <div class="area-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <div class="area-title">Bidang Bisnis</div>
+          <p class="area-desc">Mungkin kamu bukan kurang usaha — tapi berada di bidang yang tidak selaras dengan energi,
+            kekuatan, dan potensi terbaikmu.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="area-card" onclick="switchVideo(8)">
+          <div class="area-num">Materi #9</div>
+          <div class="area-icon"><i class="fa-solid fa-bolt"></i></div>
+          <div class="area-title">Skill</div>
+          <p class="area-desc">Skill yang salah menghasilkan hasil yang salah. Kenali skill apa yang benar-benar perlu
+            kamu bangun untuk mencapai versi terbaikmu.</p>
+          <a href="#video" class="area-link">Tonton Video <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== -->
+  <!-- VIDEO PLAYER                                            -->
+  <!-- ====================================================== -->
+  <section class="sec sec-white" id="video">
+    <div class="container">
+      <div class="video-section-header reveal">
+        <p class="eyebrow">Tonton Semua Materi</p>
+        <h2 class="h2">Mulai dari Materi Pertama</h2>
+        <p class="lead" style="margin: 0 auto 28px;">Tonton semua 9 video secara gratis. Pilih materi di bawah atau
+          tonton secara berurutan untuk hasil terbaik.</p>
+      </div>
+
+      <div class="video-tabs reveal">
+        <button class="vtab active" onclick="switchVideo(0)">1. Mindset</button>
+        <button class="vtab" onclick="switchVideo(1)">2. Emosi</button>
+        <button class="vtab" onclick="switchVideo(2)">3. Keluarga</button>
+        <button class="vtab" onclick="switchVideo(3)">4. Frekuensi</button>
+        <button class="vtab" onclick="switchVideo(4)">5. Karma & Archetype</button>
+        <button class="vtab" onclick="switchVideo(5)">6. Struktur Nama</button>
+        <button class="vtab" onclick="switchVideo(6)">7. Luck</button>
+        <button class="vtab" onclick="switchVideo(7)">8. Bidang Bisnis</button>
+        <button class="vtab" onclick="switchVideo(8)">9. Skill</button>
+      </div>
+
+      <div class="video-wrap reveal">
+        <div class="video-head">
+          <div>
+            <div class="vtag-sm" id="vid-tag">Materi #1 dari 9</div>
+            <div class="vtitle" id="vid-title">Mindset</div>
+          </div>
+          <div class="video-badge"><i class="fa-solid fa-circle-play"></i>&nbsp; Gratis Ditonton</div>
+        </div>
+        <div class="video-body">
+          <div class="video-embed">
+            <iframe id="vid-iframe" src="https://www.youtube.com/embed/EC4CewCIZFI" title="Coach Rezza Anggara"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-foot">
+            <span class="video-meta"><i class="fa-regular fa-clock"></i>&nbsp; Gratis ditonton &nbsp;·&nbsp; <span
+                id="vid-desc">Temukan kenapa mindsetmu bisa menjadi hambatan terbesar menuju kesuksesanmu</span></span>
+            <div class="video-nav">
+              <button class="vnav-btn" onclick="prevVideo()"><i class="fa-solid fa-chevron-left"></i>
+                Sebelumnya</button>
+              <button class="vnav-btn next" onclick="nextVideo()">Selanjutnya <i
+                  class="fa-solid fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== -->
+  <!-- FAQ                                                     -->
+  <!-- ====================================================== -->
+  <section class="sec sec-navy" id="faq">
+    <div class="container">
+      <div class="faq-layout">
+
+        <!-- Kiri: judul + kontak -->
+        <div class="faq-left reveal">
+          <p class="eyebrow">Pertanyaan Umum</p>
+          <h2 class="h2">Masih Ada yang Ingin Kamu Tanyakan?</h2>
+          <p class="lead">Berikut pertanyaan yang paling sering kami terima dari para penonton dan calon klien Coach
+            Rezza.</p>
+          <div class="faq-contact-box">
+            <p>Tidak menemukan jawaban yang kamu cari? Hubungi kami langsung — dengan senang hati kami akan menjawab
+              semua pertanyaanmu.</p>
+            <a href="mailto:hello@rezzaanggara.com" class="btn-white">Hubungi Kami</a>
+          </div>
+        </div>
+
+        <!-- Kanan: accordion -->
+        <div class="faq-list reveal reveal-d1">
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span class="faq-q-text">Apakah semua 9 video ini benar-benar gratis?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-ans">
+              <div class="faq-ans-inner">Ya, semua 9 video dapat kamu tonton sepenuhnya secara gratis melalui YouTube
+                tanpa perlu mendaftar atau membayar apapun. Cukup klik play dan mulai belajar sekarang juga.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span class="faq-q-text">Dari mana saya harus mulai menonton?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-ans">
+              <div class="faq-ans-inner">Rezza menyarankan untuk memulai dari Materi #1 Mindset, karena fondasi cara
+                berpikir adalah pintu masuk untuk memahami 8 materi berikutnya. Namun jika kamu merasa ada area tertentu
+                yang lebih relevan, kamu bisa langsung menuju materi tersebut.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span class="faq-q-text">Apakah saya perlu menonton semua 9 video sekaligus?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-ans">
+              <div class="faq-ans-inner">Tidak harus. Kamu bisa menonton satu video per hari dan meluangkan waktu untuk
+                merefleksikan isinya. Justru pendekatan bertahap seperti ini yang sering menghasilkan insight paling
+                dalam dan perubahan yang lebih nyata dalam hidupmu.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span class="faq-q-text">Apa bedanya video ini dengan program coaching berbayar?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-ans">
+              <div class="faq-ans-inner">Video ini memberikan pemahaman dan awareness tentang 9 area penghambat. Program
+                coaching bersama Rezza jauh lebih mendalam — kamu akan mendapat pendampingan personal, analisis
+                kondisimu secara spesifik, dan rencana aksi yang disesuaikan langsung dengan situasimu.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span class="faq-q-text">Apakah materi ini cocok untuk semua orang?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-ans">
+              <div class="faq-ans-inner">Ya. Materi ini dirancang untuk siapapun yang merasa stuck, belum mencapai
+                potensi penuhnya, atau ingin memahami lebih dalam apa yang sebenarnya menghambat mereka — baik karyawan,
+                pengusaha, mahasiswa, maupun siapapun yang sedang dalam perjalanan pertumbuhan diri.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">
+              <span class="faq-q-text">Bagaimana cara bekerja sama langsung dengan Coach Rezza?</span>
+              <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-ans">
+              <div class="faq-ans-inner">Kamu bisa menghubungi kami melalui email di hello@rezzaanggara.com atau melalui
+                media sosial. Tim kami akan membalas dan membantu kamu menemukan program yang paling sesuai — mulai dari
+                sesi 1-on-1 hingga program transformasi intensif.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== -->
+  <!-- TENTANG COACH                                           -->
+  <!-- ====================================================== -->
+  <section class="sec sec-white" id="tentang">
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal reveal-d1">
+          <img class="about-img" src="img2.png" alt="Coach Rezza Anggara" />
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Tentang Rezza</p>
+          <h2 class="h2">Mengapa Rezza Membuat 9 Video Ini?</h2>
+          <div class="quote-block">
+            <p>"Setelah 10+ tahun mendampingi ratusan orang, saya selalu menemukan pola yang sama — ada 9 area yang
+              terus muncul sebagai akar dari kegagalan mereka. Video ini saya buat agar kamu bisa menemukannya sendiri."
+            </p>
+            <cite>— Coach Rezza Anggara</cite>
+          </div>
+          <ul class="about-list">
+            <li>
+              <div class="about-icon"><i class="fa-solid fa-bullseye" style="color:var(--navy);font-size:0.85rem;"></i>
+              </div>
+              <div><strong>10+ Tahun Pengalaman Coaching</strong>Mendampingi individu, profesional, dan pengusaha
+                menemukan akar masalah dan melakukan transformasi nyata dalam hidupnya.</div>
+            </li>
+            <li>
+              <div class="about-icon"><i class="fa-solid fa-users" style="color:var(--navy);font-size:0.85rem;"></i>
+              </div>
+              <div><strong>500+ Klien Berhasil Berubah</strong>Dari berbagai latar belakang — karyawan, pengusaha,
+                hingga mahasiswa — semua menemukan jalan yang tepat bersama Rezza.</div>
+            </li>
+            <li>
+              <div class="about-icon"><i class="fa-solid fa-microphone-lines"
+                  style="color:var(--navy);font-size:0.85rem;"></i></div>
+              <div><strong>Pembicara Nasional & Regional</strong>Tampil di berbagai event, perusahaan, kampus, dan media
+                di Indonesia dan Asia Tenggara.</div>
+            </li>
+          </ul>
+          <a href="#video" class="btn-solid">Tonton 9 Video Gratis</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LINKS BAR -->
+  <div class="links-bar">
+    <a class="link-item" href="#materi">
+      <span class="li-sub">9 Materi</span>
+      <span class="li-title">Cek Area Penghambatmu</span>
+      <span class="li-action">Lihat Semua Materi →</span>
+    </a>
+    <a class="link-item" href="#faq">
+      <span class="li-sub">FAQ</span>
+      <span class="li-title">Pertanyaan Umum</span>
+      <span class="li-action">Lihat Jawaban →</span>
+    </a>
+    <a class="link-item" href="mailto:hello@rezzaanggara.com">
+      <span class="li-sub">Coaching</span>
+      <span class="li-title">Bekerja Bersama Rezza</span>
+      <span class="li-action">Hubungi Sekarang →</span>
+    </a>
+  </div>
+
+  <!-- ====================================================== -->
+  <!-- CTA FINAL                                               -->
+  <!-- ====================================================== -->
+  <section class="sec sec-navy" style="padding-top:72px; padding-bottom:72px;">
+    <div class="container">
+      <div class="cta-center reveal">
+        <p class="eyebrow">Jangan Tunda Lagi</p>
+        <h2 class="h2" style="max-width:540px; margin: 0 auto 18px;">
+          Jangan Biarkan <span>9 Area Ini</span> Terus Menghambat Hidupmu
+        </h2>
+        <p class="lead" style="margin: 0 auto 32px; text-align:center;">Tonton semua video gratis, temukan area mana
+          yang paling perlu kamu benahi, dan mulai perjalanan transformasimu hari ini.</p>
+        <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+          <a href="#video" class="btn-white">Tonton Semua Video</a>
+          <a href="mailto:hello@rezzaanggara.com" class="btn-outline-white">Ikuti Program Coaching</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== -->
+  <!-- FOOTER                                                  -->
+  <!-- ====================================================== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Rezza Anggara</div>
+        <div class="footer-tagline">Life Transformation Coach — Membantu kamu menemukan dan membenahi akar masalah yang
+          selama ini menghambatmu.</div>
+      </div>
+      <div class="footer-col">
+        <h4>9 Materi</h4>
+        <ul>
+          <li><a href="#video" onclick="switchVideo(0)">1. Mindset</a></li>
+          <li><a href="#video" onclick="switchVideo(1)">2. Emosi</a></li>
+          <li><a href="#video" onclick="switchVideo(2)">3. Keluarga</a></li>
+          <li><a href="#video" onclick="switchVideo(3)">4. Frekuensi</a></li>
+          <li><a href="#video" onclick="switchVideo(4)">5. Karma &amp; Archetype</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>&nbsp;</h4>
+        <ul>
+          <li><a href="#video" onclick="switchVideo(5)">6. Struktur Nama</a></li>
+          <li><a href="#video" onclick="switchVideo(6)">7. Luck</a></li>
+          <li><a href="#video" onclick="switchVideo(7)">8. Bidang Bisnis</a></li>
+          <li><a href="#video" onclick="switchVideo(8)">9. Skill</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Tentang</h4>
+        <ul>
+          <li><a href="#tentang">Tentang Rezza</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#">Program Coaching</a></li>
+          <li><a href="mailto:hello@rezzaanggara.com">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Rezza Anggara. All Rights Reserved.</div>
+      <div class="footer-socials">
+        <a href="#" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* VIDEO SWITCHER */
+    const videos = [
+      { id: 'EC4CewCIZFI', title: 'Mindset', desc: 'Temukan kenapa mindsetmu bisa menjadi hambatan terbesar menuju kesuksesanmu' },
+      { id: 'dXA912Ovlyo', title: 'Emosi', desc: 'Pahami bagaimana emosi yang tidak dikelola bisa menyabotase hidupmu tanpa sadar' },
+      { id: 'g1-dBBjjkjE', title: 'Keluarga', desc: 'Temukan pola tersembunyi dari lingkungan keluarga yang mungkin masih mempengaruhimu' },
+      { id: 'Kcp2Yk02UJ0', title: 'Frekuensi', desc: 'Pelajari bagaimana energi dan frekuensimu menentukan apa yang masuk ke dalam hidupmu' },
+      { id: 'iG_QAMar4dM', title: 'Karma & Archetype', desc: 'Kenali pola karma dan archetype dalam dirimu yang menciptakan siklus berulang' },
+      { id: 'ewraDGzlwk4', title: 'Struktur Nama', desc: 'Pahami energi dan makna di balik nama yang kamu bawa sepanjang hidupmu' },
+      { id: 'D6s3Bnh-4eE', title: 'Luck', desc: 'Pelajari cara nyata menciptakan kondisi yang mengundang keberuntungan masuk ke hidupmu' },
+      { id: 'a8CmjqsIcls', title: 'Bidang Bisnis', desc: 'Temukan apakah bidang yang kamu geluti sudah selaras dengan energi dan potensimu' },
+      { id: 'jh0jG_V-oeQ', title: 'Skill', desc: 'Kenali skill tepat yang perlu kamu bangun untuk mencapai versi terbaik dirimu' },
+    ];
+    let current = 0;
+
+    function switchVideo(idx) {
+      current = idx;
+      const v = videos[idx];
+      document.getElementById('vid-iframe').src = 'https://www.youtube.com/embed/' + v.id;
+      document.getElementById('vid-title').textContent = v.title;
+      document.getElementById('vid-tag').textContent = 'Materi #' + (idx + 1) + ' dari 9';
+      document.getElementById('vid-desc').textContent = v.desc;
+      document.querySelectorAll('.vtab').forEach((t, i) => t.classList.toggle('active', i === idx));
+      document.getElementById('video').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    function nextVideo() { if (current < videos.length - 1) switchVideo(current + 1); }
+    function prevVideo() { if (current > 0) switchVideo(current - 1); }
+
+    /* FAQ ACCORDION */
+    function toggleFaq(btn) {
+      const ans = btn.nextElementSibling;
+      const wasOpen = btn.classList.contains('open');
+      // close all
+      document.querySelectorAll('.faq-q.open').forEach(b => {
+        b.classList.remove('open');
+        b.nextElementSibling.classList.remove('open');
+      });
+      // open if was closed
+      if (!wasOpen) {
+        btn.classList.add('open');
+        ans.classList.add('open');
+      }
+    }
+
+    /* SCROLL REVEAL */
+    const obs = new IntersectionObserver(entries =>
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 75);
+      }), { threshold: 0.08 }
+    );
+    document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+  </script>
+
+</body>
+
+</html>
